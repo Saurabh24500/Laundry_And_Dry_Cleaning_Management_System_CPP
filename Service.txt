@@ -1,0 +1,8 @@
+1
+Wash
+2
+Iron
+3
+Dry Cleaning
+4
+Wash and Iron
