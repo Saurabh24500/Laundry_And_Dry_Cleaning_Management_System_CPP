@@ -1,0 +1,192 @@
+1
+101
+Cotton Shirt
+1
+Wash
+40
+2
+101
+Cotton Shirt
+2
+Iron
+30
+3
+101
+Cotton Shirt
+3
+Dry Cleaning
+80
+4
+101
+Cotton Shirt
+4
+Wash and Iron
+60
+5
+102
+Formal Trouser
+1
+Wash
+45
+6
+102
+Formal Trouser
+2
+Iron
+30
+7
+102
+Formal Trouser
+3
+Dry Cleaning
+90
+8
+102
+Formal Trouser
+4
+Wash and Iron
+65
+9
+103
+Kurta Pyjama
+1
+Wash
+50
+10
+103
+Kurta Pyjama
+2
+Iron
+35
+11
+103
+Kurta Pyjama
+3
+Dry Cleaning
+95
+12
+103
+Kurta Pyjama
+4
+Wash and Iron
+70
+13
+104
+Blazer
+1
+Wash
+60
+14
+104
+Blazer
+2
+Iron
+40
+15
+104
+Blazer
+3
+Dry Cleaning
+100
+16
+104
+Blazer
+4
+Wash and Iron
+80
+17
+105
+Silk Saree
+1
+Wash
+55
+18
+105
+Silk Saree
+2
+Iron
+40
+19
+105
+Silk Saree
+3
+Dry Cleaning
+100
+20
+105
+Silk Saree
+4
+Wash and Iron
+75
+21
+106
+Women Kurti
+1
+Wash
+40
+22
+106
+Women Kurti
+2
+Iron
+30
+23
+106
+Women Kurti
+3
+Dry Cleaning
+80
+24
+106
+Women Kurti
+4
+Wash and Iron
+60
+25
+107
+Salwar Suit
+1
+Wash
+60
+26
+107
+Salwar Suit
+2
+Iron
+45
+27
+107
+Salwar Suit
+3
+Dry Cleaning
+100
+28
+107
+Salwar Suit
+4
+Wash and Iron
+80
+29
+108
+Dupatta
+1
+Wash
+30
+30
+108
+Dupatta
+2
+Iron
+30
+31
+108
+Dupatta
+3
+Dry Cleaning
+60
+32
+108
+Dupatta
+4
+Wash and Iron
+50
