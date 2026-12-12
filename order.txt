@@ -1,0 +1,43 @@
+1 1 310 2
+15-10-2026
+101 101 4 60 3
+Cotton Shirt
+Wash and Iron
+102 102 4 65 2
+Formal Trouser
+Wash and Iron
+2 2 380 3
+18-10-2026
+201 105 3 100 2
+Silk Saree
+Dry Cleaning
+202 106 1 40 3
+Women Kurti
+Wash
+203 108 2 30 2
+Dupatta
+Iron
+3 3 200 2
+20-10-2026
+301 104 3 100 1
+Blazer
+Dry Cleaning
+302 103 1 50 2
+Kurta Pyjama
+Wash
+4 4 320 2
+25-10-2026
+401 107 3 100 2
+Salwar Suit
+Dry Cleaning
+402 106 4 60 2
+Women Kurti
+Wash and Iron
+5 1 190 2
+15-10-2026
+501 101 2 30 4
+Cotton Shirt
+Iron
+502 103 2 35 2
+Kurta Pyjama
+Iron
