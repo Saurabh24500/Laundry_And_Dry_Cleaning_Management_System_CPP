@@ -1,0 +1,16 @@
+101
+Cotton Shirt
+102
+Formal Trouser
+103
+Kurta Pyjama
+104
+Blazer
+105
+Silk Saree
+106
+Women Kurti
+107
+Salwar Suit
+108
+Dupatta
