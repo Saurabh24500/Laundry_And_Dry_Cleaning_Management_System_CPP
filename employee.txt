@@ -1,0 +1,40 @@
+1
+Mahesh Solanki
+9825567801
+mahesh.solanki@gmail.com
+5 Kaliyawadi, Navsari
+234512347801
+Manager
+30000
+2
+Sunita Rathod
+9898678902
+sunita.rathod@gmail.com
+31 Jalalpore Road, Navsari
+345623458902
+Cashier
+18000
+3
+Dinesh Tandel
+9726789003
+dinesh.tandel@gmail.com
+9 Tavdi Faliya, Navsari
+456734569003
+Washer
+15000
+4
+Kavita Halpati
+9904890104
+kavita.halpati@gmail.com
+14 Eru Char Rasta, Navsari
+567845670104
+Ironing Staff
+15000
+5
+Jayesh Prajapati
+9879901205
+jayesh.prajapati@gmail.com
+27 Sayaji Library Road, Navsari
+678956781205
+Delivery Boy
+14000
